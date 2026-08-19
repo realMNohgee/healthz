@@ -1,4 +1,5 @@
 # healthz 💚
+![CI](https://github.com/realMNohgee/healthz/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **HTTP health check endpoint tester.** Zero dependencies, pure Python stdlib.
 
